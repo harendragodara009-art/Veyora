@@ -1,0 +1,780 @@
+{
+  "entities": {
+    "StorefrontConfigDocument": {
+      "title": "StorefrontConfigDocument",
+      "description": "Public storefront brand, theme, homepage, and policy configuration rendered to storefront visitors.",
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Configuration schema version identifier."
+        },
+        "phaseLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Current platform phase display label."
+        },
+        "brand": {
+          "type": "object",
+          "description": "Brand wordmark, tagline, positioning, assets references, and browser identity."
+        },
+        "theme": {
+          "type": "object",
+          "description": "Palette, semantic colors, typography tokens, buttons, and layout settings."
+        },
+        "homepage": {
+          "type": "object",
+          "description": "Homepage hero, pillars, and section ordering/visibility."
+        },
+        "policies": {
+          "type": "object",
+          "description": "Public shipping, return, and currency policy summaries."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update."
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "UID of the authorized admin who persisted the document."
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "phaseLabel",
+        "brand",
+        "theme",
+        "homepage",
+        "policies",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "NavigationConfigDocument": {
+      "title": "NavigationConfigDocument",
+      "description": "Public storefront header, mega menu categories, mobile drawer, and footer configuration.",
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "header": {
+          "type": "object",
+          "description": "Header sticky behavior, logo variant, and utility bar configuration."
+        },
+        "primaryCustomerNav": {
+          "type": "array",
+          "description": "Primary storefront header navigation items."
+        },
+        "categoryNav": {
+          "type": "array",
+          "description": "Desktop mega menu and mobile accordion department definitions."
+        },
+        "mobileNav": {
+          "type": "object",
+          "description": "Mobile drawer visibility flags."
+        },
+        "footerColumns": {
+          "type": "array",
+          "description": "Footer link columns."
+        },
+        "footer": {
+          "type": "object",
+          "description": "Footer newsletter visual, region, social placeholders, and legal links."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "header",
+        "primaryCustomerNav",
+        "categoryNav",
+        "mobileNav",
+        "footerColumns",
+        "footer",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "SeoConfigDocument": {
+      "title": "SeoConfigDocument",
+      "description": "Public SEO metadata defaults including title templates, description, locale, and OpenGraph image reference.",
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "defaultTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "titleTemplate": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "defaultDescription": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 200
+        },
+        "openGraphLocale": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 20
+        },
+        "socialImage": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "robotsPolicy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "defaultTitle",
+        "titleTemplate",
+        "defaultDescription",
+        "openGraphLocale",
+        "socialImage",
+        "robotsPolicy",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Minimum private user/admin profile document. Authorization is NEVER derived from this document; Firebase Custom Claims are the sole source of truth.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "providerIds": {
+          "type": "array",
+          "description": "Bounded list of Firebase Auth provider IDs."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastLoginAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "email",
+        "displayName",
+        "providerIds",
+        "createdAt",
+        "updatedAt",
+        "lastLoginAt"
+      ]
+    },
+    "AdminAuditLog": {
+      "title": "AdminAuditLog",
+      "description": "Append-only operational audit record for admin configuration changes (future/admin-only).",
+      "type": "object",
+      "properties": {
+        "actorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "actorRole": {
+          "type": "string",
+          "enum": ["admin", "editor", "support"]
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "targetPath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["actorUid", "actorRole", "action", "targetPath", "createdAt"]
+    },
+    "CategoryDocument": {
+      "title": "CategoryDocument",
+      "description": "Dynamic multi-level storefront category document. Only active categories (isActive == true) are publicly readable.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "parentCategoryId": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "Optional parent category document ID or null for top-level categories."
+        },
+        "displayOrder": {
+          "type": "number"
+        },
+        "isActive": {
+          "type": "boolean"
+        },
+        "seoTitle": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "seoDescription": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        }
+      },
+      "required": [
+        "name",
+        "slug",
+        "description",
+        "imageUrl",
+        "parentCategoryId",
+        "displayOrder",
+        "isActive",
+        "seoTitle",
+        "seoDescription",
+        "createdAt",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "ProductDocument": {
+      "title": "ProductDocument",
+      "description": "Dynamic storefront product document. Only published products (status == published) are publicly readable. Contains zero supplier costs or private admin notes.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "shortDescription": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 300
+        },
+        "fullDescription": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 5000
+        },
+        "categoryId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subcategoryId": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "Optional child category document ID or null."
+        },
+        "brand": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 64,
+          "pattern": "^[A-Z0-9][A-Z0-9_\\-]{1,63}$"
+        },
+        "imageUrls": {
+          "type": "array",
+          "description": "Bounded list (0..6; >=1 when published) of HTTPS primary image URLs."
+        },
+        "galleryImageUrls": {
+          "type": "array",
+          "description": "Bounded list (0..12) of HTTPS additional gallery image URLs."
+        },
+        "sellingPrice": {
+          "type": "number"
+        },
+        "compareAtPrice": {
+          "type": "number",
+          "description": "Optional compare-at price strictly greater than sellingPrice, or null."
+        },
+        "currency": {
+          "type": "string",
+          "enum": ["INR"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "published", "archived"]
+        },
+        "availability": {
+          "type": "string",
+          "enum": ["unspecified", "in_stock", "out_of_stock"]
+        },
+        "attributes": {
+          "type": "array",
+          "description": "Bounded list (0..20) of structured key/value product attributes."
+        },
+        "variants": {
+          "type": "array",
+          "description": "Bounded list (0..30) of optional product variants."
+        },
+        "seoTitle": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "seoDescription": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "searchKeywords": {
+          "type": "array",
+          "description": "Bounded list (0..30) of normalized lowercase search keywords."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp when published, or null."
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        }
+      },
+      "required": [
+        "name",
+        "slug",
+        "shortDescription",
+        "fullDescription",
+        "categoryId",
+        "subcategoryId",
+        "brand",
+        "sku",
+        "imageUrls",
+        "galleryImageUrls",
+        "sellingPrice",
+        "compareAtPrice",
+        "currency",
+        "status",
+        "availability",
+        "attributes",
+        "variants",
+        "seoTitle",
+        "seoDescription",
+        "searchKeywords",
+        "createdAt",
+        "updatedAt",
+        "publishedAt",
+        "updatedBy"
+      ]
+    },
+    "CustomerAddressDocument": {
+      "title": "CustomerAddressDocument",
+      "description": "Private customer shipping address stored under users/{userId}/addresses/{addressId}. Owner-only read/write; never exposed to other customers.",
+      "type": "object",
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "recipientName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "phone": { "type": "string", "minLength": 10, "maxLength": 10, "pattern": "^[6-9][0-9]{9}$" },
+        "addressLine1": { "type": "string", "minLength": 5, "maxLength": 160 },
+        "addressLine2": { "type": "string", "maxLength": 160 },
+        "landmark": { "type": "string", "maxLength": 100 },
+        "city": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "state": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "pincode": { "type": "string", "minLength": 6, "maxLength": 6, "pattern": "^[1-9][0-9]{5}$" },
+        "countryCode": { "type": "string", "enum": ["IN"] },
+        "isDefault": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "label",
+        "recipientName",
+        "phone",
+        "addressLine1",
+        "addressLine2",
+        "landmark",
+        "city",
+        "state",
+        "pincode",
+        "countryCode",
+        "isDefault",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CartItemDocument": {
+      "title": "CartItemDocument",
+      "description": "Owner-only persistent cart item stored at carts/{userId}/items/{productId}. Strictly forbids client-supplied prices, titles, totals, or discounts.",
+      "type": "object",
+      "properties": {
+        "qty": { "type": "integer", "minimum": 1, "maximum": 99 },
+        "addedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["qty", "addedAt", "updatedAt"]
+    },
+    "WishlistItemDocument": {
+      "title": "WishlistItemDocument",
+      "description": "Owner-only saved wishlist item stored at wishlists/{userId}/items/{productId}. Product metadata is hydrated from the published catalogue API.",
+      "type": "object",
+      "properties": {
+        "addedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["addedAt"]
+    },
+    "OrderDocument": {
+      "title": "OrderDocument",
+      "description": "Immutable-snapshot customer order document. Readable by owner or verified admin panel member; all writes are server-only.",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "pattern": "^VEY-[0-9]{8}-[A-Z0-9]{4,8}$" },
+        "ownerUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "idempotencyKey": { "type": "string", "minLength": 8, "maxLength": 128 },
+        "items": { "type": "array" },
+        "subtotal": { "type": "number" },
+        "tax": { "type": "number" },
+        "shipping": { "type": "number" },
+        "total": { "type": "number" },
+        "currency": { "type": "string", "enum": ["INR"] },
+        "shippingAddressSnapshot": { "type": "object" },
+        "paymentStatus": { "type": "string", "enum": ["unpaid", "pending", "authorized", "paid", "failed", "refunded"] },
+        "orderStatus": { "type": "string", "enum": ["pending_payment", "confirmed", "processing", "packed", "shipped", "delivered", "cancelled"] },
+        "inventoryReservationStatus": { "type": "string", "enum": ["none", "reserved", "fulfilled", "released"] },
+        "fulfilmentHistory": { "type": "array", "description": "Append-only fulfilment transition and inventory reservation audit trail." },
+        "paymentProviderRef": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "orderNumber",
+        "ownerUid",
+        "idempotencyKey",
+        "items",
+        "subtotal",
+        "tax",
+        "shipping",
+        "total",
+        "currency",
+        "shippingAddressSnapshot",
+        "paymentStatus",
+        "orderStatus",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "InventoryDocument": {
+      "title": "InventoryDocument",
+      "description": "Authoritative private inventory record at inventory/{productId}. Stores onHand and reserved only; available is always derived as onHand - reserved.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "skuSnapshot": { "type": "string", "minLength": 2, "maxLength": 64, "pattern": "^[A-Z0-9][A-Z0-9_\\-]{1,63}$" },
+        "trackingEnabled": { "type": "boolean" },
+        "onHand": { "type": "integer", "minimum": 0, "maximum": 1000000 },
+        "reserved": { "type": "integer", "minimum": 0, "maximum": 1000000 },
+        "lowStockThreshold": { "type": "integer", "minimum": 0, "maximum": 1000000, "description": "Nullable explicit low-stock threshold configured by an authorized admin." },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "version": { "type": "integer", "minimum": 1 }
+      },
+      "required": [
+        "productId",
+        "skuSnapshot",
+        "trackingEnabled",
+        "onHand",
+        "reserved",
+        "lowStockThreshold",
+        "updatedAt",
+        "updatedBy",
+        "version"
+      ]
+    },
+    "InventoryMovementDocument": {
+      "title": "InventoryMovementDocument",
+      "description": "Append-only inventory movement ledger entry written atomically with every stock mutation.",
+      "type": "object",
+      "properties": {
+        "movementId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "skuSnapshot": { "type": "string", "minLength": 2, "maxLength": 64, "pattern": "^[A-Z0-9][A-Z0-9_\\-]{1,63}$" },
+        "productNameSnapshot": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "movementType": {
+          "type": "string",
+          "enum": [
+            "INITIAL_STOCK",
+            "STOCK_RECEIVED",
+            "STOCK_ADJUSTMENT",
+            "DAMAGE_REMOVAL",
+            "ORDER_RESERVATION",
+            "ORDER_RELEASE",
+            "ORDER_FULFILMENT",
+            "CORRECTION"
+          ]
+        },
+        "quantityDelta": { "type": "integer" },
+        "onHandBefore": { "type": "integer", "minimum": 0 },
+        "onHandAfter": { "type": "integer", "minimum": 0 },
+        "reservedBefore": { "type": "integer", "minimum": 0 },
+        "reservedAfter": { "type": "integer", "minimum": 0 },
+        "reason": { "type": "string", "minLength": 3, "maxLength": 300 },
+        "referenceType": { "type": "string", "enum": ["manual", "physical_count", "damage_report", "order", "system_config"] },
+        "referenceId": { "type": "string", "maxLength": 128 },
+        "idempotencyKey": { "type": "string", "minLength": 8, "maxLength": 128 },
+        "actorUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "movementId",
+        "productId",
+        "skuSnapshot",
+        "productNameSnapshot",
+        "movementType",
+        "quantityDelta",
+        "onHandBefore",
+        "onHandAfter",
+        "reservedBefore",
+        "reservedAfter",
+        "reason",
+        "referenceType",
+        "referenceId",
+        "idempotencyKey",
+        "actorUid",
+        "createdAt"
+      ]
+    },
+    "InventoryIdempotencyDocument": {
+      "title": "InventoryIdempotencyDocument",
+      "description": "Append-only idempotency key record preventing duplicate stock mutations on retry.",
+      "type": "object",
+      "properties": {
+        "idempotencyKey": { "type": "string", "minLength": 8, "maxLength": 128 },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "movementId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "action": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "actorUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["idempotencyKey", "productId", "movementId", "action", "actorUid", "createdAt"]
+    },
+    "ProductAvailabilityDocument": {
+      "title": "ProductAvailabilityDocument",
+      "description": "Non-sensitive public customer availability projection updated atomically with inventory/{productId}. Contains zero stock quantities or operator details.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "availabilityState": { "type": "string", "enum": ["available", "unavailable", "confirming", "tracking_disabled"] },
+        "trackingEnabled": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "availabilityState", "trackingEnabled", "updatedAt"]
+    },
+    "FutureCollectionPlaceholder": {
+      "title": "FutureCollectionPlaceholder",
+      "description": "Reserved Firestore collection denied by default until its dedicated commerce phase is implemented.",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["draft", "published", "archived"]
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/config/storefront": {
+      "schema": { "$ref": "#/entities/StorefrontConfigDocument" },
+      "description": "Public storefront brand, theme, homepage, and policies configuration. Publicly readable; writable only by verified admin/editor claims."
+    },
+    "/config/navigation": {
+      "schema": { "$ref": "#/entities/NavigationConfigDocument" },
+      "description": "Public header, mega menu, mobile drawer, and footer navigation configuration. Publicly readable; writable only by verified admin/editor claims."
+    },
+    "/config/seo": {
+      "schema": { "$ref": "#/entities/SeoConfigDocument" },
+      "description": "Public SEO defaults. Publicly readable; writable only by verified admin/editor claims."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user/admin profile document (PII isolated to owner or verified admin; contains zero client-editable role fields)."
+    },
+    "/users/{userId}/addresses/{addressId}": {
+      "schema": { "$ref": "#/entities/CustomerAddressDocument" },
+      "description": "Owner-only private Indian shipping addresses under the authenticated user's UID path."
+    },
+    "/adminAuditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AdminAuditLog" },
+      "description": "Immutable admin audit log entries readable by verified admins only; append-only for verified admin/editor."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/CategoryDocument" },
+      "description": "Active Phase 05 multi-level catalogue categories. Public read restricted to isActive == true; writes restricted to verified admin/editor claims."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/ProductDocument" },
+      "description": "Active Phase 05 catalogue products. Public read restricted to status == published; writes restricted to verified admin/editor claims."
+    },
+    "/inventory/{productId}": {
+      "schema": { "$ref": "#/entities/InventoryDocument" },
+      "description": "Active Phase 07 authoritative private inventory records. Readable by verified admin panel members; mutations restricted to strict admin claims."
+    },
+    "/inventoryMovements/{movementId}": {
+      "schema": { "$ref": "#/entities/InventoryMovementDocument" },
+      "description": "Active Phase 07 append-only inventory movement audit ledger. Readable by verified admin panel members; append-only for strict admin claims."
+    },
+    "/inventoryIdempotency/{idempotencyId}": {
+      "schema": { "$ref": "#/entities/InventoryIdempotencyDocument" },
+      "description": "Active Phase 07 append-only idempotency guard for stock mutations. Strict admin get/create only."
+    },
+    "/productAvailability/{productId}": {
+      "schema": { "$ref": "#/entities/ProductAvailabilityDocument" },
+      "description": "Active Phase 07 non-sensitive public customer availability projection updated atomically with inventory/{productId}."
+    },
+    "/carts/{userId}/items/{productId}": {
+      "schema": { "$ref": "#/entities/CartItemDocument" },
+      "description": "Owner-only persistent shopping cart items. Strictly forbids client-supplied prices, titles, or admin edits."
+    },
+    "/wishlists/{userId}/items/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItemDocument" },
+      "description": "Owner-only persistent wishlist items. Product metadata is hydrated from the published catalogue API."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderDocument" },
+      "description": "Customer orders with immutable item and address snapshots. Owner or verified admin panel member read; fulfilment lifecycle updates restricted to strict admin with immutable financials/payment/snapshots."
+    },
+    "/suppliers/{supplierId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Reserved supplier profiles collection. Denied by default until the supplier phase."
+    },
+    "/carts/{userId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Parent cart container document denied by default; items live in carts/{userId}/items/{productId}."
+    },
+    "/wishlists/{userId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Parent wishlist container document denied by default; items live in wishlists/{userId}/items/{productId}."
+    },
+    "/addresses/{addressId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Legacy root address path denied by default; addresses live under users/{userId}/addresses/{addressId}."
+    },
+    "/payments/{paymentId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Private server-only payment references. Denied to all clients."
+    },
+    "/shipments/{shipmentId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Reserved server-only shipment records collection. Denied by default to all clients."
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/FutureCollectionPlaceholder" },
+      "description": "Reserved customer product reviews collection. Denied by default until the reviews phase."
+    }
+  }
+}

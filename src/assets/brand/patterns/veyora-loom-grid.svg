@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-label="VEYORA architectural loom grid pattern">
+  <defs>
+    <pattern id="veyora-loom" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" stroke="#B89563" stroke-opacity="0.22" stroke-width="0.75" />
+      <path d="M24 22H26.6L30 33.4V36L24 22Z" fill="#172B3A" fill-opacity="0.1" />
+      <path d="M36 22H34.4L30 34V36L36 22Z" fill="#B89563" fill-opacity="0.18" />
+    </pattern>
+  </defs>
+  <rect width="120" height="120" fill="#F6F4EF" />
+  <rect width="120" height="120" fill="url(#veyora-loom)" />
+</svg>

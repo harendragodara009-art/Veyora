@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none" role="img" aria-label="VEYORA social sharing card">
+  <rect width="1200" height="630" fill="#F6F4EF" />
+  <rect x="44" y="44" width="1112" height="542" stroke="#E2DDD3" stroke-width="1.5" />
+  <rect x="64" y="64" width="380" height="502" fill="#172B3A" />
+  <rect x="82" y="82" width="344" height="466" stroke="#B89563" stroke-opacity="0.4" stroke-width="1" />
+
+  <!-- Centered Monogram inside Deep Navy Plinth -->
+  <g transform="translate(174, 212) scale(2.5)">
+    <path d="M13 14H20.6L32 43.8V52L13 14Z" fill="#F6F4EF" />
+    <path d="M51 14H46.2L32 45.6V52L51 14Z" fill="#B89563" />
+    <rect x="26.5" y="14" width="11" height="2.2" fill="#B89563" />
+  </g>
+
+  <!-- Right Editorial Column -->
+  <rect x="516" y="144" width="72" height="2" fill="#B89563" />
+  <text x="516" y="128" font-family="Plus Jakarta Sans, sans-serif" font-size="14" letter-spacing="3" fill="#8A6A3B">CONTEMPORARY INDIAN RETAIL HOUSE</text>
+
+  <!-- Custom Vector Wordmark -->
+  <g transform="translate(510, 198) scale(2.15)">
+    <path d="M4 6H7.8L15 25.8V30L4 6Z" fill="#172B3A" />
+    <path d="M26 6H23.4L15 26.6V30L26 6Z" fill="#172B3A" />
+    <path d="M44 6H61V8.4H47.2V16.8H58.4V19.1H47.2V27.6H61V30H44V6Z" fill="#172B3A" />
+    <path d="M78 6H81.8L89 17.2L96.6 6H99.6L90.6 19.2V30H87.4V19.2L78 6Z" fill="#172B3A" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M128 6C121.373 6 116 11.373 116 18C116 24.627 121.373 30 128 30C134.627 30 140 24.627 140 18C140 11.373 134.627 6 128 6ZM128 8.3C123.029 8.3 119 12.643 119 18C119 23.357 123.029 27.7 128 27.7C132.971 27.7 137 23.357 137 18C137 12.643 132.971 8.3 128 8.3Z" fill="#172B3A" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M158 6H169.5C174.4 6 177.6 8.8 177.6 13C177.6 16.4 175.4 18.8 171.8 19.6L178.6 30H174.8L168.4 20H161.2V30H158V6ZM161.2 8.4V17.6H169.2C172.6 17.6 174.4 15.8 174.4 13C174.4 10.2 172.6 8.4 169.2 8.4H161.2Z" fill="#172B3A" />
+    <path d="M206 6L194 30H196.9L200.4 23H211.4L214.8 30H218.4L206.4 6H206ZM201.5 20.8L206 11.4L210.4 20.8H201.5Z" fill="#172B3A" />
+  </g>
+
+  <text x="516" y="330" font-family="Cormorant Garamond, Georgia, serif" font-size="40" font-style="italic" fill="#263D32">Curated for Everyday Living.</text>
+  <line x1="516" y1="382" x2="1084" y2="382" stroke="#E2DDD3" stroke-width="1.5" />
+  <text x="516" y="430" font-family="Plus Jakarta Sans, sans-serif" font-size="18" fill="#5B6066">Fashion · Home &amp; Kitchen · Beauty · Lifestyle · Electronics</text>
+  <text x="516" y="518" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="2" fill="#5B6066">VEYORA.IN · BENGALURU, INDIA · INR (₹)</text>
+</svg>

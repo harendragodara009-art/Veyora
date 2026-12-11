@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="VEYORA monogram">
+  <g id="veyora-monogram-light">
+    <path d="M13 14H20.6L32 43.8V52L13 14Z" fill="#172B3A" />
+    <path d="M51 14H46.2L32 45.6V52L51 14Z" fill="#B89563" />
+    <rect x="26.5" y="14" width="11" height="2.2" fill="#B89563" />
+  </g>
+</svg>

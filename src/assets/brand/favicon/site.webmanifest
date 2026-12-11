@@ -1,0 +1,17 @@
+{
+  "name": "VEYORA — Curated for Everyday Living",
+  "short_name": "VEYORA",
+  "description": "Contemporary Indian multi-category online retail house beginning with fashion and expanding into home, kitchen, beauty, lifestyle, and electronics.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#172B3A",
+  "background_color": "#F6F4EF",
+  "icons": [
+    {
+      "src": "/src/assets/brand/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

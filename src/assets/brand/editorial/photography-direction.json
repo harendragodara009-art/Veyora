@@ -1,0 +1,40 @@
+{
+  "brand": "VEYORA",
+  "artDirection": {
+    "lighting": "Soft diffused natural daylight or directional studio side light with calm architectural shadows; never harsh flash or over-saturated color grading.",
+    "surfaces": "Honed limestone, warm travertine stone, unbleached linen, matte plaster, and natural oiled oak echoing the #F6F4EF Warm Ivory canvas.",
+    "paletteHarmony": "Anchor scenes in Deep Navy (#172B3A), Warm Ivory (#F6F4EF), Champagne Brass (#B89563), and Forest Green (#263D32).",
+    "framing": "Generous negative space, upright architectural verticals, consistent 4:3 product card ratios and 16:9 editorial hero aspect ratios.",
+    "prohibited": [
+      "Cluttered discount stickers or promotional overlays baked into photographs",
+      "Harsh neon lighting or glossy artificial 3D renders",
+      "Stock-photo smiles or staged lifestyle tropes"
+    ]
+  },
+  "referenceAssets": [
+    {
+      "id": "hero-gallery",
+      "role": "Primary Editorial Hero (16:9)",
+      "path": "/src/assets/images/veyora_editorial_hero_1796925201111.jpg",
+      "notes": "Architectural Indian courtyard daylight paired with Deep Navy tailoring and honed travertine."
+    },
+    {
+      "id": "pillar-fashion",
+      "role": "Fashion & Tailoring Direction (4:3)",
+      "path": "/src/assets/images/veyora_pillar_fashion_1796925201888.jpg",
+      "notes": "Tactile handloom linen and khadi silk fold detail on pale stone."
+    },
+    {
+      "id": "pillar-home",
+      "role": "Home & Kitchen Direction (4:3)",
+      "path": "/src/assets/images/veyora_pillar_home_1796925203324.jpg",
+      "notes": "Matte stoneware ceramics and brushed champagne brass under soft side light."
+    },
+    {
+      "id": "pillar-lifestyle",
+      "role": "Beauty, Lifestyle & Objects Direction (4:3)",
+      "path": "/src/assets/images/veyora_pillar_lifestyle_1796925203753.jpg",
+      "notes": "Calm everyday material pairings—amber glass, forest linen, and brass."
+    }
+  ]
+}

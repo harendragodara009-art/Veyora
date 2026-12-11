@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@theme {
+  /* VEYORA Brand Palette Tokens */
+  --color-veyora-navy: #172B3A;
+  --color-veyora-navy-hover: #10202C;
+  --color-veyora-ivory: #F6F4EF;
+  --color-veyora-ivory-deep: #EDE9E0;
+  --color-veyora-champagne: #B89563;
+  --color-veyora-champagne-muted: #9E7C4C;
+  --color-veyora-forest: #263D32;
+  --color-veyora-white: #FFFFFF;
+  --color-veyora-ink: #202326;
+  --color-veyora-muted: #777777;
+  --color-veyora-muted-accessible: #5B6066;
+  --color-veyora-border: #E2DDD3;
+  --color-veyora-border-strong: #CCC4B6;
+
+  /* Editorial Typography Families */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Refined Motion Timing */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  /* Core Brand Tokens */
+  --veyora-primary: #172B3A;
+  --veyora-surface-canvas: #F6F4EF;
+  --veyora-surface-elevated: #FFFFFF;
+  --veyora-accent-champagne: #B89563;
+  --veyora-accent-forest: #263D32;
+  --veyora-text-primary: #202326;
+  --veyora-text-secondary: #777777;
+  --veyora-border-hairline: #E2DDD3;
+
+  /* Semantic Color Tokens (Phase 02) */
+  --veyora-bg: #F6F4EF;
+  --veyora-surface: #FFFFFF;
+  --veyora-surface-muted: #EDE9E0;
+  --veyora-text-secondary-accessible: #5B6066;
+  --veyora-action-primary: #172B3A;
+  --veyora-action-primary-hover: #10202C;
+  --veyora-action-secondary: #263D32;
+  --veyora-action-secondary-hover: #1C2F26;
+  --veyora-border-strong: #CCC4B6;
+  --veyora-success: #263D32;
+  --veyora-success-bg: #EDF2EF;
+  --veyora-warning: #8F6526;
+  --veyora-warning-bg: #FBF6EC;
+  --veyora-error: #8C2D2D;
+  --veyora-error-bg: #F9EFEF;
+  --veyora-disabled-bg: #EBE7DF;
+  --veyora-disabled-text: #8C8982;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--veyora-text-primary);
+    background-color: var(--veyora-bg);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--veyora-action-primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* VEYORA 9-Role Editorial Typography Tokens */
+.type-display {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.5vw, 4rem);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.type-page-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+.type-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.625rem, 2.4vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+}
+
+.type-product-title {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.005em;
+}
+
+.type-body {
+  font-family: var(--font-sans);
+  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.type-small-label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+
+.type-nav {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.type-price {
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.type-button {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}

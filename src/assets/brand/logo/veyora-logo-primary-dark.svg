@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 40" width="284" height="40" fill="none" role="img" aria-label="VEYORA primary logo dark background">
+  <g id="veyora-primary-mark-dark">
+    <path d="M4 7H9.4L17.5 28.4V34L4 7Z" fill="#F6F4EF" />
+    <path d="M31 7H27.6L17.5 29.6V34L31 7Z" fill="#B89563" />
+    <rect x="13.5" y="7" width="8" height="1.6" fill="#B89563" />
+    <rect x="43" y="9" width="1" height="22" fill="#B89563" />
+  </g>
+  <g id="veyora-primary-wordmark-dark" transform="translate(56, 2)">
+    <path d="M4 6H7.8L15 25.8V30L4 6Z" fill="#F6F4EF" />
+    <path d="M26 6H23.4L15 26.6V30L26 6Z" fill="#F6F4EF" />
+    <path d="M44 6H61V8.4H47.2V16.8H58.4V19.1H47.2V27.6H61V30H44V6Z" fill="#F6F4EF" />
+    <path d="M78 6H81.8L89 17.2L96.6 6H99.6L90.6 19.2V30H87.4V19.2L78 6Z" fill="#F6F4EF" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M128 6C121.373 6 116 11.373 116 18C116 24.627 121.373 30 128 30C134.627 30 140 24.627 140 18C140 11.373 134.627 6 128 6ZM128 8.3C123.029 8.3 119 12.643 119 18C119 23.357 123.029 27.7 128 27.7C132.971 27.7 137 23.357 137 18C137 12.643 132.971 8.3 128 8.3Z" fill="#F6F4EF" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M158 6H169.5C174.4 6 177.6 8.8 177.6 13C177.6 16.4 175.4 18.8 171.8 19.6L178.6 30H174.8L168.4 20H161.2V30H158V6ZM161.2 8.4V17.6H169.2C172.6 17.6 174.4 15.8 174.4 13C174.4 10.2 172.6 8.4 169.2 8.4H161.2Z" fill="#F6F4EF" />
+    <path d="M206 6L194 30H196.9L200.4 23H211.4L214.8 30H218.4L206.4 6H206ZM201.5 20.8L206 11.4L210.4 20.8H201.5Z" fill="#F6F4EF" />
+  </g>
+</svg>

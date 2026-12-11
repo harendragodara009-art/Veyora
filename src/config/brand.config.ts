@@ -1,0 +1,42 @@
+import type { BrandConfig } from './storefront.schema';
+
+export const brandConfig: BrandConfig = {
+  name: 'VEYORA',
+  tagline: 'Curated for Everyday Living.',
+  positioning:
+    'A contemporary Indian multi-category online retail house beginning with refined everyday fashion and expanding deliberately into home, kitchen, beauty, lifestyle, and electronics.',
+  country: 'India',
+  currency: 'INR',
+  currencySymbol: '₹',
+  locale: 'en-IN',
+  logoText: 'VEYORA',
+  logoMarkAlt: 'VEYORA primary monogram and architectural wordmark',
+  faviconPath: '/src/assets/brand/favicon/favicon.svg',
+  contactEmail: 'concierge@veyora.in',
+  supportHours: 'Monday to Saturday, 10:00 – 19:00 IST',
+  registeredCity: 'Bengaluru, India',
+  assets: {
+    primaryLogoLight: '/src/assets/brand/logo/veyora-logo-primary-light.svg',
+    primaryLogoDark: '/src/assets/brand/logo/veyora-logo-primary-dark.svg',
+    primaryLogoMono: '/src/assets/brand/logo/veyora-logo-primary-mono.svg',
+    secondaryLogoLight: '/src/assets/brand/logo/veyora-logo-secondary-light.svg',
+    secondaryLogoDark: '/src/assets/brand/logo/veyora-logo-secondary-dark.svg',
+    secondaryLogoMono: '/src/assets/brand/logo/veyora-logo-secondary-mono.svg',
+    monogramLight: '/src/assets/brand/logo/veyora-monogram-light.svg',
+    monogramDark: '/src/assets/brand/logo/veyora-monogram-dark.svg',
+    monogramMono: '/src/assets/brand/logo/veyora-monogram-mono.svg',
+    faviconSvg: '/src/assets/brand/favicon/favicon.svg',
+    faviconMaskSvg: '/src/assets/brand/favicon/favicon-monochrome.svg',
+    manifestPath: '/src/assets/brand/favicon/site.webmanifest',
+    socialShareImage: '/src/assets/brand/social/veyora-og-default.svg',
+    socialAvatar: '/src/assets/brand/social/veyora-social-avatar.svg',
+    editorialBannerLight: '/src/assets/brand/banners/veyora-editorial-banner-light.svg',
+    editorialBannerDark: '/src/assets/brand/banners/veyora-editorial-banner-dark.svg',
+    loomPattern: '/src/assets/brand/patterns/veyora-loom-grid.svg',
+  },
+  browserIdentity: {
+    title: 'VEYORA — Curated for Everyday Living',
+    themeColor: '#172B3A',
+    backgroundColor: '#F6F4EF',
+  },
+};

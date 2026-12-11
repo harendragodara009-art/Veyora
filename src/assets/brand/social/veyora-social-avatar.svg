@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="VEYORA social profile avatar">
+  <rect width="512" height="512" fill="#172B3A" />
+  <rect x="28" y="28" width="456" height="456" stroke="#B89563" stroke-opacity="0.4" stroke-width="2" />
+  <g transform="translate(80, 80) scale(5.5)">
+    <path d="M13 14H20.6L32 43.8V52L13 14Z" fill="#F6F4EF" />
+    <path d="M51 14H46.2L32 45.6V52L51 14Z" fill="#B89563" />
+    <rect x="26.5" y="14" width="11" height="2.2" fill="#B89563" />
+  </g>
+</svg>
